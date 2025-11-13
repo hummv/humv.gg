@@ -1,0 +1,237 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>hummv – Official Website</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="description" content="hummv's official website" />
+
+  <!-- Fonts similar to your Streamlabs theme -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Barlow:wght@400;600;700&family=Roboto:wght@400;500;700&display=swap"
+    rel="stylesheet"
+  />
+
+  <!-- Main stylesheet -->
+  <link rel="stylesheet" href="styles.css" />
+
+  <!-- Favicon / avatar -->
+  <link
+    rel="icon"
+    type="image/png"
+    href="https://static-cdn.jtvnw.net/jtv_user_pictures/823b6b16-9249-45d3-8e2f-36ef63951539-profile_image-300x300.png"
+  />
+</head>
+<body>
+  <div class="site-background">
+    <div class="site-overlay">
+      <div class="site-shell">
+        <!-- HEADER / NAV -->
+        <header class="site-header" id="top">
+          <div class="brand">
+            <img
+              class="brand-avatar"
+              src="https://static-cdn.jtvnw.net/jtv_user_pictures/823b6b16-9249-45d3-8e2f-36ef63951539-profile_image-300x300.png"
+              alt="hummv avatar"
+            />
+            <div class="brand-text">
+              <div class="brand-name">hummv</div>
+              <div class="brand-subtitle">Official stream hub</div>
+            </div>
+          </div>
+
+          <nav class="nav">
+            <a href="#home">Home</a>
+            <a href="#watch">Watch</a>
+            <a href="#support">Support</a>
+            <a href="#merch">Merch</a>
+            <a href="#contact">Contact</a>
+          </nav>
+        </header>
+
+        <main class="site-main">
+          <!-- HERO: STREAM + SUPPORT -->
+          <section class="section section--hero" id="home">
+            <div class="hero-grid">
+              <!-- Stream panel -->
+              <div class="hero-column" id="watch">
+                <div class="card card--stream">
+                  <div class="card-header">
+                    <h2>Live Stream</h2>
+                    <span class="card-pill">hummv</span>
+                  </div>
+                  <div class="card-body">
+                    <div class="stream-embed">
+                      <!--
+                        IMPORTANT:
+                        Change the "parent" query param below to the domain where
+                        this site will live (for Twitch's embed security rules).
+                        For example:
+                        ?channel=hummv&parent=yourdomain.com
+                      -->
+                      <iframe
+                        src="https://player.twitch.tv/?channel=hummv&parent=humv.gg"
+                        frameborder="0"
+                        allowfullscreen="true"
+                        scrolling="no"
+                        title="Twitch stream embed"
+                      ></iframe>
+                    </div>
+
+                    <p class="stream-note">
+                      If the stream is offline, you can still catch everything here:
+                    </p>
+
+                    <div class="button-row">
+                      <a
+                        class="btn btn-primary"
+                        href="https://twitch.tv/hummv"
+                        target="_blank"
+                        rel="noreferrer"
+                      >
+                        Watch on Twitch
+                      </a>
+                      <!-- Update if your Kick / YouTube URLs are different -->
+                      <a
+                        class="btn btn-ghost"
+                        href="https://www.youtube.com/results?search_query=hummv"
+                        target="_blank"
+                        rel="noreferrer"
+                      >
+                        VODs / Clips
+                      </a>
+                    </div>
+                  </div>
+                </div>
+              </div>
+
+              <!-- Support panel -->
+              <div class="hero-column" id="support">
+                <div class="card card--support">
+                  <div class="card-header">
+                    <h2>Support the Stream</h2>
+                  </div>
+                  <div class="card-body">
+                    <p class="support-text">
+                      Tips &amp; merch help keep the HUMV rolling and the good vibes flowing.
+                    </p>
+
+                    <div class="button-column">
+                      <a
+                        class="btn btn-tip"
+                        href="https://streamlabs.com/hummv/tip"
+                        target="_blank"
+                        rel="noreferrer"
+                      >
+                        Send a Tip
+                      </a>
+                      <a
+                        class="btn btn-secondary"
+                        href="https://streamlabs.com/hummv/merch"
+                        target="_blank"
+                        rel="noreferrer"
+                        id="merch"
+                      >
+                        Shop the Merch
+                      </a>
+                    </div>
+
+                    <ul class="support-list">
+                      <li>💥 FPS, Siege &amp; Smite 2 shenanigans</li>
+                      <li>🚙 HUMV vibes and high energy streams</li>
+                      <li>🧃 Fueled by Juvee</li>
+                    </ul>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </section>
+
+          <!-- ABOUT (you can paste any text from your Streamlabs page here) -->
+          <section class="section section--about" id="about">
+            <div class="section-inner">
+              <h2>About hummv</h2>
+              <p>
+                This is hummv&apos;s official website – your one-stop hub for the stream,
+                tips, merch, and everything HUMV. Bring the chaos, bring the laughs,
+                and enjoy the ride.
+              </p>
+              <!--
+                If you have a custom "About" text on Streamlabs, paste it here
+                to keep the wording exactly the same.
+              -->
+            </div>
+          </section>
+
+          <!-- CONTACT / SOCIALS -->
+          <section class="section section--contact" id="contact">
+            <div class="section-inner">
+              <h2>Contact &amp; Socials</h2>
+              <p class="contact-text">
+                For collabs, sponsorships, or business inquiries, use your preferred
+                contact method (e.g., email, Discord, Twitter). Add your links here:
+              </p>
+
+              <div class="social-grid">
+                <!-- Replace these href values with your real links -->
+                <a
+                  class="social-link"
+                  href="https://twitch.tv/hummv"
+                  target="_blank"
+                  rel="noreferrer"
+                >
+                  <span class="social-label">Twitch</span>
+                  <span class="social-url">twitch.tv/hummv</span>
+                </a>
+                <a
+                  class="social-link"
+                  href="https://kick.com/hummv"
+                  target="_blank"
+                  rel="noreferrer"
+                >
+                  <span class="social-label">Kick</span>
+                  <span class="social-url">kick.com/hummv</span>
+                </a>
+                <a
+                  class="social-link"
+                  href="https://www.youtube.com/results?search_query=hummv"
+                  target="_blank"
+                  rel="noreferrer"
+                >
+                  <span class="social-label">YouTube</span>
+                  <span class="social-url">Search &quot;hummv&quot;</span>
+                </a>
+                <a
+                  class="social-link"
+                  href="#"
+                  target="_blank"
+                  rel="noreferrer"
+                >
+                  <span class="social-label">Discord</span>
+                  <span class="social-url">your Discord invite link</span>
+                </a>
+              </div>
+            </div>
+          </section>
+        </main>
+
+        <!-- FOOTER -->
+        <footer class="site-footer">
+          <div class="footer-inner">
+            <span>© <span id="year"></span> hummv</span>
+            <span class="footer-dot">•</span>
+            <span>Tips &amp; merch powered by Streamlabs</span>
+          </div>
+        </footer>
+      </div>
+    </div>
+  </div>
+
+  <script>
+    // Set current year in footer
+    document.getElementById("year").textContent = new Date().getFullYear();
+  </script>
+</body>
+</html>
